@@ -1,0 +1,52 @@
+{
+  "start": "17:40",
+  "sunset": "19:12",
+  "maxCrowd": 70,
+  "items": [
+    {
+      "name": "Old Town Alley",
+      "travelMin": 8,
+      "stayMin": 15,
+      "idealOffsetMin": -75,
+      "light": 72,
+      "crowd": 35,
+      "tripod": true
+    },
+    {
+      "name": "Cathedral Steps",
+      "travelMin": 10,
+      "stayMin": 20,
+      "idealOffsetMin": -45,
+      "light": 85,
+      "crowd": 80,
+      "tripod": false
+    },
+    {
+      "name": "River Bend Rail",
+      "travelMin": 12,
+      "stayMin": 20,
+      "idealOffsetMin": -15,
+      "light": 95,
+      "crowd": 55,
+      "tripod": true
+    },
+    {
+      "name": "Harbor Cranes",
+      "travelMin": 9,
+      "stayMin": 15,
+      "idealOffsetMin": 5,
+      "light": 90,
+      "crowd": 30,
+      "tripod": true
+    },
+    {
+      "name": "Lighthouse Point",
+      "travelMin": 14,
+      "stayMin": 25,
+      "idealOffsetMin": 25,
+      "light": 78,
+      "crowd": 20,
+      "tripod": true
+    }
+  ]
+}
