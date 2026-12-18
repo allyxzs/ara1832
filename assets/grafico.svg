@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 340" font-family="sans-serif">
+<rect width="760" height="340" fill="#0b0f17"/>
+<text x="28" y="42" fill="#f1f5f9" font-size="22" font-weight="bold">ARA 1832 — per-stop score</text>
+<text x="28" y="85" fill="#cbd5e1" font-size="14">Old Town Alley</text>
+<rect x="300" y="70" width="360" height="18" rx="9" fill="#ffffff22"/>
+<rect x="300" y="70" width="239" height="18" rx="9" fill="#fbbf24"/>
+<text x="672" y="85" fill="#f1f5f9" font-size="15" font-weight="bold">67</text>
+<text x="28" y="129" fill="#cbd5e1" font-size="14">Cathedral Steps</text>
+<rect x="300" y="114" width="360" height="18" rx="9" fill="#ffffff22"/>
+<rect x="300" y="114" width="264" height="18" rx="9" fill="#fbbf24"/>
+<text x="672" y="129" fill="#f1f5f9" font-size="15" font-weight="bold">74</text>
+<text x="28" y="173" fill="#cbd5e1" font-size="14">River Bend Rail</text>
+<rect x="300" y="158" width="360" height="18" rx="9" fill="#ffffff22"/>
+<rect x="300" y="158" width="316" height="18" rx="9" fill="#fbbf24"/>
+<text x="672" y="173" fill="#f1f5f9" font-size="15" font-weight="bold">88</text>
+<text x="28" y="217" fill="#cbd5e1" font-size="14">Harbor Cranes</text>
+<rect x="300" y="202" width="360" height="18" rx="9" fill="#ffffff22"/>
+<rect x="300" y="202" width="317" height="18" rx="9" fill="#fbbf24"/>
+<text x="672" y="217" fill="#f1f5f9" font-size="15" font-weight="bold">88</text>
+<text x="28" y="261" fill="#cbd5e1" font-size="14">Lighthouse Point</text>
+<rect x="300" y="246" width="360" height="18" rx="9" fill="#ffffff22"/>
+<rect x="300" y="246" width="267" height="18" rx="9" fill="#fbbf24"/>
+<text x="672" y="261" fill="#f1f5f9" font-size="15" font-weight="bold">74</text>
+</svg>
